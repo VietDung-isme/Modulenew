@@ -1,0 +1,26 @@
+{
+    "configurations": [
+        {
+            "name": "bt_soc_empty_silabs_debug:default_config",
+            "cwd": "${workspaceFolder}",
+            "type": "cortex-debug",
+            "request": "launch",
+            "serverpath": "C:\\Users\\VDestmoi\\.silabs\\slt\\installs\\archive\\exx32-v6.0.32\\JLinkGDBServerCL.exe",
+            "servertype": "jlink",
+            "gdbPath": "C:\\Users\\VDestmoi\\.silabs\\slt\\installs\\archive\\exx32-v6.0.32\\arm-none-eabi-gdb.exe",
+            "device": "EFR32MG24BxxxF1536",
+            "svdFile": "C:\\Users\\VDestmoi\\AppData\\Local\\Temp\\silabs_extension\\silabs_extension\\svd\\EFR32MG24B210F1536IM48.svd",
+            "runToEntryPoint": "main",
+            "rtos": "FreeRTOS",
+            "showDevDebugOutput": "raw",
+            "executable": "f:/2025.2/IMU_VSC/ModuleTest/bt_soc_empty/cmake_gcc/build/base/bt_soc_empty.out",
+            "preLaunchTask": "bt_soc_empty_silabs_debug:default_config_combined",
+            "breakAfterReset": true,
+            "serialNumber": "440329889",
+            "overrideLaunchCommands": [
+                "exec-file f:/2025.2/IMU_VSC/ModuleTest/bt_soc_empty/cmake_gcc/build/base/bt_soc_empty.out",
+                "symbol-file f:/2025.2/IMU_VSC/ModuleTest/bt_soc_empty/cmake_gcc/build/base/bt_soc_empty.out"
+            ]
+        }
+    ]
+}

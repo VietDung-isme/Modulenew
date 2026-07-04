@@ -1,0 +1,47 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "bt_soc_empty_silabs_debug:default_config_setup",
+            "type": "shell",
+            "command": "C:/Users/VDestmoi/.silabs/slt/installs/conan/p/cmakefa35ab0687064/p/bin/cmake.exe --preset project",
+            "options": {
+                "cwd": "f:/2025.2/IMU_VSC/ModuleTest/bt_soc_empty/cmake_gcc"
+            }
+        },
+        {
+            "label": "bt_soc_empty_silabs_debug:default_config_build",
+            "type": "shell",
+            "command": "C:/Users/VDestmoi/.silabs/slt/installs/conan/p/cmakefa35ab0687064/p/bin/cmake.exe --build --preset default_config",
+            "options": {
+                "cwd": "f:/2025.2/IMU_VSC/ModuleTest/bt_soc_empty/cmake_gcc"
+            }
+        },
+        {
+            "label": "bt_soc_empty_silabs_debug:default_config_flash",
+            "type": "shell",
+            "command": "C:/Users/VDestmoi/.silabs/slt/installs/archive/Simplicity Commander/commander.exe",
+            "args": [
+                "flash",
+                "f:/2025.2/IMU_VSC/ModuleTest/bt_soc_empty/cmake_gcc/build/base/bt_soc_empty.hex",
+                "--halt",
+                "--serialno",
+                "440329889",
+                "--device",
+                "EFR32MG24B210F1536IM48"
+            ]
+        },
+        {
+            "label": "bt_soc_empty_silabs_debug:default_config_combined",
+            "dependsOrder": "sequence",
+            "presentation": {
+                "reveal": "never"
+            },
+            "dependsOn": [
+                "bt_soc_empty_silabs_debug:default_config_setup",
+                "bt_soc_empty_silabs_debug:default_config_build",
+                "bt_soc_empty_silabs_debug:default_config_flash"
+            ]
+        }
+    ]
+}
